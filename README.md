@@ -15,7 +15,7 @@ The tool takes a website URL or manually pasted homepage text and returns:
 
 1. Clone the repository:
 
-    git clone YOUR_REPO_URL
+    git clone https://github.com/Justin2777/website-clarity-analyzer.git
     cd website-clarity-analyzer
 
 2. Create and activate a virtual environment:
